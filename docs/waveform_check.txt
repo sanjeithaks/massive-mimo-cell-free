@@ -1,0 +1,18 @@
+﻿VCD file : C:\Users\USER\Documents\MIMO\sim\waveform.vcd (23096 bytes)
+Signals  : tx_power, spectral_eff, ber, interference_load, div_zero, valid_out
+
+tx_power           transitions=68    values=['0', '239', '100', '175', '299', '194', '1170', '49', '50']
+spectral_eff       transitions=84    values=['0', '8', '7', '10', '3277', '1', '6', '5', '4', '12', '9', '6553']
+ber                transitions=96    values=['0', '3', '7', '6', '14417', '2', '120', '1', '5', '8', '1310', '13107']
+interference_load  transitions=67    values=['0', '333', '125', '1333', '454', '50', '200', '307', '259', '157', '58', '450', '100']
+div_zero           transitions=18    values=['1', '0']
+valid_out          transitions=4     values=['0', '1']
+
+[PASS] tx_power: all expected values observed
+[PASS] spectral_eff: all expected values observed
+[PASS] ber: all expected values observed
+[PASS] div_zero: all expected values observed
+[PASS] no X/Z values observed in any monitored signal
+[PASS] valid_out toggled 4 times, confirming pipeline handshake
+
+WAVEFORM CHECK: PASS

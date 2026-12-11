@@ -1,0 +1,29 @@
+# Simulation / build artefacts
+sim/*.vvp
+sim/*.vcd
+sim/*.fst
+sim/*.log
+sim/*.out
+*.vvp
+*.vcd
+*.fst
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary extraction files for the reference PDF
+pdf_images/
+pdf_raw_utf8.txt
+pdf_norm_utf8.txt
+pdf_text.txt
+pdf_text_clean.txt
+extract_pdf.py
+extract_images.py
+zoom.py
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
